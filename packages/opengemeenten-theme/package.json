@@ -21,7 +21,7 @@
     "@utrecht/top-task-link-css": "1.4.1",
     "http-server": "14.1.1",
     "lodash-es": "4.17.21",
-    "p-limit": "6.2.0",
+    "p-limit": "7.3.3",
     "postcss": "8.5.3",
     "style-dictionary": "4.3.3",
     "tsx": "4.19.3"
